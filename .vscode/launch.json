@@ -5,12 +5,12 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "nwjs",
+            "name": "Python run GameEngine",
+            "type": "debugpy",
             "request": "launch",
-            "name": "Launch NWjs",
-            "nwjsVersion": "any",
-            "webRoot": "${workspaceFolder}",
-            "reloadAfterAttached": true
+            "program": "engine.py",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Clear terminal"
         }
     ]
 }
